@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment variables — NEVER commit this
+.env
+
+# Node
+node_modules/
+dist/
+.DS_Store
+
+# Vite cache
+frontend/.vite/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
